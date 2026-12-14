@@ -1,15 +1,15 @@
-# Copyright (C) 2025 Algoritmika Ltd
+# Copyright (C) 2026 Algoritmika Ltd
 # This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: Custom Cart and Checkout Info for WooCommerce 2.0.0\n"
+"Project-Id-Version: Custom Cart and Checkout Info for WooCommerce 2.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/custom-cart-info-for-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2025-05-30T15:33:44+00:00\n"
+"POT-Creation-Date: 2026-12-14T17:39:17+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: custom-cart-and-checkout-info-for-woocommerce\n"
@@ -39,327 +39,327 @@ msgstr ""
 msgid "https://profiles.wordpress.org/algoritmika/"
 msgstr ""
 
-#: includes/class-alg-wc-ccci.php:180
+#: includes/class-alg-wc-ccci.php:193
 msgid "Settings"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:25
+#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:33
 msgid "Cart Items"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:41
-#: includes/settings/class-alg-wc-ccci-settings-general.php:41
+#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:49
+#: includes/settings/class-alg-wc-ccci-settings-general.php:49
 msgid "Shortcode info"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:42
+#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:50
 msgid "shortcode can retrieve various product related information, like product SKU, ID, price etc. For example:"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:44
-#: includes/settings/class-alg-wc-ccci-settings-general.php:44
+#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:52
+#: includes/settings/class-alg-wc-ccci-settings-general.php:52
 msgid "Attributes"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:45
-#: includes/settings/class-alg-wc-ccci-settings-general.php:45
+#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:53
+#: includes/settings/class-alg-wc-ccci-settings-general.php:53
 msgid "text/HTML added before the final output."
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:46
-#: includes/settings/class-alg-wc-ccci-settings-general.php:46
+#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:54
+#: includes/settings/class-alg-wc-ccci-settings-general.php:54
 msgid "text/HTML added after the final output."
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:47
+#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:55
 msgid "attribute defines which product info to display:"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:83
+#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:91
 msgid "Cart Items Table"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:87
-#: includes/settings/class-alg-wc-ccci-settings-general.php:90
+#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:95
+#: includes/settings/class-alg-wc-ccci-settings-general.php:97
 msgid "You can use shortcodes and/or HTML here."
 msgstr ""
 
 #. Translators: %s: Shortcode example.
-#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:90
-#: includes/settings/class-alg-wc-ccci-settings-general.php:93
+#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:98
+#: includes/settings/class-alg-wc-ccci-settings-general.php:100
 msgid "E.g.: %s."
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:97
+#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:105
 msgid "Cart items table"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:98
-#: includes/settings/class-alg-wc-ccci-settings-general.php:101
+#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:106
+#: includes/settings/class-alg-wc-ccci-settings-general.php:108
 msgid "Enable section"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:104
+#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:112
 msgid "Add before each item name"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:112
+#: includes/settings/class-alg-wc-ccci-settings-cart-items.php:120
 msgid "Add after each item name"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:25
-#: includes/settings/class-alg-wc-ccci-settings-general.php:86
+#: includes/settings/class-alg-wc-ccci-settings-general.php:33
+#: includes/settings/class-alg-wc-ccci-settings-general.php:93
 msgid "Info Blocks"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:42
+#: includes/settings/class-alg-wc-ccci-settings-general.php:50
 msgid "shortcode can retrieve various cart related information, like total items weight, total items count etc. For example:"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:47
+#: includes/settings/class-alg-wc-ccci-settings-general.php:55
 msgid "attribute defines which cart info to display:"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:100
+#: includes/settings/class-alg-wc-ccci-settings-general.php:107
 msgid "Info blocks"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:107
+#: includes/settings/class-alg-wc-ccci-settings-general.php:114
 msgid "Total blocks"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:108
+#: includes/settings/class-alg-wc-ccci-settings-general.php:115
 msgid "New settings fields will be displayed, if you change this number and \"Save changes\"."
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:123
+#: includes/settings/class-alg-wc-ccci-settings-general.php:133
 msgid "Info Block"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:128
+#: includes/settings/class-alg-wc-ccci-settings-general.php:138
 msgid "Content"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:136
+#: includes/settings/class-alg-wc-ccci-settings-general.php:146
 msgid "Position"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:143
+#: includes/settings/class-alg-wc-ccci-settings-general.php:153
 msgid "Cart: Before cart"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:144
+#: includes/settings/class-alg-wc-ccci-settings-general.php:154
 msgid "Cart: Before cart table"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:145
+#: includes/settings/class-alg-wc-ccci-settings-general.php:155
 msgid "Cart: Before cart contents"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:146
+#: includes/settings/class-alg-wc-ccci-settings-general.php:156
 msgid "Cart: Cart contents"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:147
+#: includes/settings/class-alg-wc-ccci-settings-general.php:157
 msgid "Cart: Cart coupon"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:148
+#: includes/settings/class-alg-wc-ccci-settings-general.php:158
 msgid "Cart: Cart actions"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:149
+#: includes/settings/class-alg-wc-ccci-settings-general.php:159
 msgid "Cart: After cart contents"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:150
+#: includes/settings/class-alg-wc-ccci-settings-general.php:160
 msgid "Cart: After cart table"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:151
+#: includes/settings/class-alg-wc-ccci-settings-general.php:161
 msgid "Cart: Cart collaterals"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:152
+#: includes/settings/class-alg-wc-ccci-settings-general.php:162
 msgid "Cart: After cart"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:153
+#: includes/settings/class-alg-wc-ccci-settings-general.php:163
 msgid "Cart: Before cart totals"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:154
+#: includes/settings/class-alg-wc-ccci-settings-general.php:164
 msgid "Cart: Cart totals: Before shipping"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:155
+#: includes/settings/class-alg-wc-ccci-settings-general.php:165
 msgid "Cart: Cart totals: After shipping"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:156
+#: includes/settings/class-alg-wc-ccci-settings-general.php:166
 msgid "Cart: Cart totals: Before order total"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:157
+#: includes/settings/class-alg-wc-ccci-settings-general.php:167
 msgid "Cart: Cart totals: After order total"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:158
+#: includes/settings/class-alg-wc-ccci-settings-general.php:168
 msgid "Cart: Proceed to checkout"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:159
+#: includes/settings/class-alg-wc-ccci-settings-general.php:169
 msgid "Cart: After cart totals"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:160
+#: includes/settings/class-alg-wc-ccci-settings-general.php:170
 msgid "Cart: Before shipping calculator"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:161
+#: includes/settings/class-alg-wc-ccci-settings-general.php:171
 msgid "Cart: After shipping calculator"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:162
+#: includes/settings/class-alg-wc-ccci-settings-general.php:172
 msgid "Cart: If cart is empty"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:164
+#: includes/settings/class-alg-wc-ccci-settings-general.php:174
 msgid "Mini cart: Before mini cart"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:165
+#: includes/settings/class-alg-wc-ccci-settings-general.php:175
 msgid "Mini cart: Before buttons"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:166
+#: includes/settings/class-alg-wc-ccci-settings-general.php:176
 msgid "Mini cart: After mini cart"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:168
+#: includes/settings/class-alg-wc-ccci-settings-general.php:178
 msgid "Checkout: Before checkout form"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:169
+#: includes/settings/class-alg-wc-ccci-settings-general.php:179
 msgid "Checkout: Before customer details"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:170
+#: includes/settings/class-alg-wc-ccci-settings-general.php:180
 msgid "Checkout: Billing"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:171
+#: includes/settings/class-alg-wc-ccci-settings-general.php:181
 msgid "Checkout: Shipping"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:172
+#: includes/settings/class-alg-wc-ccci-settings-general.php:182
 msgid "Checkout: After customer details"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:173
+#: includes/settings/class-alg-wc-ccci-settings-general.php:183
 msgid "Checkout: Before order review"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:174
+#: includes/settings/class-alg-wc-ccci-settings-general.php:184
 msgid "Checkout: Order review"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:175
+#: includes/settings/class-alg-wc-ccci-settings-general.php:185
 msgid "Checkout: After order review"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:176
+#: includes/settings/class-alg-wc-ccci-settings-general.php:186
 msgid "Checkout: After checkout form"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:177
+#: includes/settings/class-alg-wc-ccci-settings-general.php:187
 msgid "Checkout: Before checkout shipping form"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:178
+#: includes/settings/class-alg-wc-ccci-settings-general.php:188
 msgid "Checkout: After checkout shipping form"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:179
+#: includes/settings/class-alg-wc-ccci-settings-general.php:189
 msgid "Checkout: Before order notes"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:180
+#: includes/settings/class-alg-wc-ccci-settings-general.php:190
 msgid "Checkout: After order notes"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:181
+#: includes/settings/class-alg-wc-ccci-settings-general.php:191
 msgid "Checkout: Before checkout billing form"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:182
+#: includes/settings/class-alg-wc-ccci-settings-general.php:192
 msgid "Checkout: After checkout billing form"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:183
+#: includes/settings/class-alg-wc-ccci-settings-general.php:193
 msgid "Checkout: Before checkout registration form"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:184
+#: includes/settings/class-alg-wc-ccci-settings-general.php:194
 msgid "Checkout: After checkout registration form"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:185
+#: includes/settings/class-alg-wc-ccci-settings-general.php:195
 msgid "Checkout: Review order before cart contents"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:186
+#: includes/settings/class-alg-wc-ccci-settings-general.php:196
 msgid "Checkout: Review order after cart contents"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:187
+#: includes/settings/class-alg-wc-ccci-settings-general.php:197
 msgid "Checkout: Review order before shipping"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:188
+#: includes/settings/class-alg-wc-ccci-settings-general.php:198
 msgid "Checkout: Review order after shipping"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:189
+#: includes/settings/class-alg-wc-ccci-settings-general.php:199
 msgid "Checkout: Review order before order total"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:190
+#: includes/settings/class-alg-wc-ccci-settings-general.php:200
 msgid "Checkout: Review order after order total"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:191
+#: includes/settings/class-alg-wc-ccci-settings-general.php:201
 msgid "Checkout: Order Received (Thank You) page"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:195
+#: includes/settings/class-alg-wc-ccci-settings-general.php:205
 msgid "Position order (i.e. priority)"
 msgstr ""
 
-#: includes/settings/class-alg-wc-ccci-settings-general.php:196
+#: includes/settings/class-alg-wc-ccci-settings-general.php:206
 msgid "Change this to fine-tune the info block inside the \"Position\"."
 msgstr ""
 
-#: includes/settings/class-alg-wc-settings-ccci.php:26
+#: includes/settings/class-alg-wc-ccci-settings.php:33
 msgid "Custom Cart & Checkout Info"
 msgstr ""
 
-#: includes/settings/class-alg-wc-settings-ccci.php:62
+#: includes/settings/class-alg-wc-ccci-settings.php:75
 msgid "Reset Settings"
 msgstr ""
 
-#: includes/settings/class-alg-wc-settings-ccci.php:67
+#: includes/settings/class-alg-wc-ccci-settings.php:80
 msgid "Reset section settings"
 msgstr ""
 
-#: includes/settings/class-alg-wc-settings-ccci.php:68
+#: includes/settings/class-alg-wc-ccci-settings.php:81
 msgid "Reset"
 msgstr ""
 
-#: includes/settings/class-alg-wc-settings-ccci.php:69
+#: includes/settings/class-alg-wc-ccci-settings.php:82
 msgid "Check the box and save changes to reset."
 msgstr ""
 
-#: includes/settings/class-alg-wc-settings-ccci.php:109
+#: includes/settings/class-alg-wc-ccci-settings.php:122
 msgid "Your settings have been reset."
 msgstr ""

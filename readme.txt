@@ -1,9 +1,8 @@
 === Custom Cart and Checkout Info for WooCommerce ===
 Contributors: algoritmika, thankstoit, anbinder, karzin
 Tags: woocommerce, cart, mini cart, checkout, custom info
-Requires at least: 4.4
-Tested up to: 6.8
-Stable tag: 2.0.1
+Tested up to: 7.2
+Stable tag: 2.1.0
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -127,8 +126,11 @@ This allow you to make timely decisions & communicate messages at the right step
 
 == Changelog ==
 
-= 2.0.1 - 29/10/2025 =
-* WC tested up to: 10.3.
+= 2.1.0 - 14/12/2026 =
+* Dev - Coding standards improved.
+* WC tested up to: 11.3.
+* Tested up to: 7.2.
+* Requires PHP: 7.4.
 
 = 2.0.0 - 30/05/2025 =
 * Dev - The free version now allows an unlimited number of info blocks.
